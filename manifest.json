@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "TV2Play Quality Fix",
+  "version": "1.0.0",
+  "description": "Removes artificial resolution restrictions on TV2Play",
+  "host_permissions": [
+    "https://play.tv2.dk/*",
+    "https://play.tv2api.dk/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://play.tv2.dk/*"],
+      "js": ["injected.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
